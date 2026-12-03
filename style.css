@@ -1,0 +1,134 @@
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #10131c;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* CABECERA */
+
+header {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #151d35, #202c4a);
+    border-bottom: 2px solid #367cff;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #aab8d4;
+    font-size: 1.1rem;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    border-left: 4px solid #367cff;
+    padding-left: 12px;
+}
+
+/* TARJETAS DE PROYECTOS */
+
+.proyectos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.proyecto {
+    background-color: #1b2233;
+    border: 1px solid #303c56;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.proyecto:hover {
+    transform: translateY(-6px);
+    border-color: #367cff;
+}
+
+.proyecto img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.contenido {
+    padding: 20px;
+}
+
+.contenido h3 {
+    margin-bottom: 10px;
+    color: #70a5ff;
+}
+
+.contenido p {
+    color: #b7c1d5;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+/* ENLACES */
+
+.contenido a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: #2868d7;
+    padding: 9px 18px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.contenido a:hover {
+    background-color: #4889ff;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 45px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    header p {
+        font-size: 0.95rem;
+    }
+
+    main {
+        padding: 25px 15px;
+    }
+
+}
