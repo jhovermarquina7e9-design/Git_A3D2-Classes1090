@@ -8,23 +8,54 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f3f1eb;
-    color: #24251f;
+    background-color: #edf2f7;
+    color: #172b42;
     line-height: 1.6;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* DECORACIÓN DE PLANTAS */
+
+.botanica {
+    position: fixed;
+    top: 12%;
+    width: 190px;
+    height: 75vh;
+    color: #7699bd;
+    opacity: 0.55;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.botanica svg {
+    width: 100%;
+    height: 100%;
+}
+
+.izquierda {
+    left: 0;
+}
+
+.derecha {
+    right: 0;
+    transform: scaleX(-1);
 }
 
 /* CABECERA */
 
 header {
-    max-width: 1100px;
+    max-width: 900px;
     margin: auto;
     padding: 100px 30px 90px;
+    position: relative;
+    z-index: 1;
 }
 
 .etiqueta {
     font-size: 12px;
     letter-spacing: 3px;
-    color: #77796b;
+    color: #6383a5;
     margin-bottom: 30px;
 }
 
@@ -36,29 +67,31 @@ header h1 {
 }
 
 header h1 span {
-    color: #89936a;
+    color: #397bb7;
 }
 
 .descripcion {
     max-width: 430px;
     margin-top: 25px;
-    color: #77796b;
+    color: #687f98;
     font-size: 16px;
 }
 
 /* CONTENIDO PRINCIPAL */
 
 main {
-    max-width: 1100px;
+    max-width: 900px;
     margin: auto;
     padding: 20px 30px 100px;
+    position: relative;
+    z-index: 1;
 }
 
 .titulo-seccion {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #d5d3c9;
+    border-bottom: 1px solid #c8d6e5;
     padding-bottom: 18px;
     margin-bottom: 25px;
 }
@@ -70,29 +103,29 @@ main {
 .titulo-seccion span {
     font-size: 11px;
     letter-spacing: 2px;
-    color: #898b7d;
+    color: #7892ad;
 }
 
-/* PROYECTO */
+/* TARJETA DEL PROYECTO */
 
 .proyecto {
     display: flex;
     align-items: center;
     gap: 35px;
     padding: 35px;
-    background-color: #e8e6dc;
-    border: 1px solid #dedbcf;
+    background-color: #dce7f1;
+    border: 1px solid #c7d7e8;
     transition: background-color 0.3s;
 }
 
 .proyecto:hover {
-    background-color: #e1e2d5;
+    background-color: #d1e0ef;
 }
 
 .numero {
     font-size: 55px;
     font-weight: 300;
-    color: #92977c;
+    color: #7297bd;
 }
 
 .contenido {
@@ -102,7 +135,7 @@ main {
 .categoria {
     font-size: 11px;
     letter-spacing: 2px;
-    color: #89936a;
+    color: #397bb7;
     font-weight: bold;
     margin-bottom: 8px;
 }
@@ -113,27 +146,27 @@ main {
 }
 
 .descripcion-proyecto {
-    color: #77796b;
+    color: #687f98;
     max-width: 500px;
     font-size: 14px;
     margin-bottom: 20px;
 }
 
-/* ENLACE */
+/* ENLACES */
 
 .contenido a {
     display: inline-block;
     text-decoration: none;
-    color: #24251f;
+    color: #172b42;
     font-size: 13px;
     font-weight: bold;
-    border-bottom: 1px solid #89936a;
+    border-bottom: 1px solid #397bb7;
     padding-bottom: 5px;
     transition: color 0.3s;
 }
 
 .contenido a:hover {
-    color: #89936a;
+    color: #397bb7;
 }
 
 .contenido a span {
@@ -142,28 +175,25 @@ main {
 
 .flecha {
     font-size: 30px;
-    color: #89936a;
-}
-
-/* FOOTER */
-
-footer {
-    max-width: 1100px;
-    margin: auto;
-    padding: 25px 30px;
-    border-top: 1px solid #d5d3c9;
-    color: #898b7d;
-    font-size: 11px;
-    letter-spacing: 2px;
-}
-
-footer span {
-    float: right;
+    color: #397bb7;
 }
 
 /* RESPONSIVE */
 
-@media (max-width: 600px) {
+@media (max-width: 1100px) {
+
+    .botanica {
+        opacity: 0.25;
+        width: 130px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .botanica {
+        display: none;
+    }
 
     header {
         padding: 70px 20px;
