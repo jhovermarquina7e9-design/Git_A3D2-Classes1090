@@ -1,4 +1,3 @@
-
 /* CONFIGURACIÓN GENERAL */
 
 * {
@@ -9,106 +8,157 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #10131c;
-    color: #ffffff;
+    background-color: #f3f1eb;
+    color: #24251f;
     line-height: 1.6;
 }
 
 /* CABECERA */
 
 header {
-    text-align: center;
-    padding: 70px 20px;
-    background: linear-gradient(135deg, #151d35, #202c4a);
-    border-bottom: 2px solid #367cff;
+    max-width: 1100px;
+    margin: auto;
+    padding: 100px 30px 90px;
+}
+
+.etiqueta {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #77796b;
+    margin-bottom: 30px;
 }
 
 header h1 {
-    font-size: 2.5rem;
-    margin-bottom: 10px;
+    font-size: clamp(45px, 8vw, 85px);
+    line-height: 1.05;
+    letter-spacing: -4px;
+    font-weight: 700;
 }
 
-header p {
-    color: #aab8d4;
-    font-size: 1.1rem;
+header h1 span {
+    color: #89936a;
+}
+
+.descripcion {
+    max-width: 430px;
+    margin-top: 25px;
+    color: #77796b;
+    font-size: 16px;
 }
 
 /* CONTENIDO PRINCIPAL */
 
 main {
-    max-width: 1200px;
+    max-width: 1100px;
     margin: auto;
-    padding: 40px 20px;
+    padding: 20px 30px 100px;
 }
 
-section {
-    margin-bottom: 50px;
-}
-
-section h2 {
-    font-size: 1.8rem;
+.titulo-seccion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #d5d3c9;
+    padding-bottom: 18px;
     margin-bottom: 25px;
-    border-left: 4px solid #367cff;
-    padding-left: 12px;
 }
 
-/* TARJETAS DE PROYECTOS */
-
-.proyectos {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
+.titulo-seccion h2 {
+    font-size: 22px;
 }
+
+.titulo-seccion span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #898b7d;
+}
+
+/* PROYECTO */
 
 .proyecto {
-    background-color: #1b2233;
-    border: 1px solid #303c56;
-    border-radius: 12px;
-    overflow: hidden;
-    transition: transform 0.3s, border-color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 35px;
+    background-color: #e8e6dc;
+    border: 1px solid #dedbcf;
+    transition: background-color 0.3s;
 }
 
 .proyecto:hover {
-    transform: translateY(-6px);
-    border-color: #367cff;
+    background-color: #e1e2d5;
 }
 
-.proyecto img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    display: block;
+.numero {
+    font-size: 55px;
+    font-weight: 300;
+    color: #92977c;
 }
 
 .contenido {
-    padding: 20px;
+    flex: 1;
+}
+
+.categoria {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #89936a;
+    font-weight: bold;
+    margin-bottom: 8px;
 }
 
 .contenido h3 {
+    font-size: 25px;
     margin-bottom: 10px;
-    color: #70a5ff;
 }
 
-.contenido p {
-    color: #b7c1d5;
+.descripcion-proyecto {
+    color: #77796b;
+    max-width: 500px;
+    font-size: 14px;
     margin-bottom: 20px;
-    font-size: 0.95rem;
 }
 
-/* ENLACES */
+/* ENLACE */
 
 .contenido a {
     display: inline-block;
     text-decoration: none;
-    color: white;
-    background-color: #2868d7;
-    padding: 9px 18px;
-    border-radius: 6px;
-    transition: background-color 0.3s;
+    color: #24251f;
+    font-size: 13px;
+    font-weight: bold;
+    border-bottom: 1px solid #89936a;
+    padding-bottom: 5px;
+    transition: color 0.3s;
 }
 
 .contenido a:hover {
-    background-color: #4889ff;
+    color: #89936a;
+}
+
+.contenido a span {
+    margin-left: 8px;
+}
+
+.flecha {
+    font-size: 30px;
+    color: #89936a;
+}
+
+/* FOOTER */
+
+footer {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 30px;
+    border-top: 1px solid #d5d3c9;
+    color: #898b7d;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+footer span {
+    float: right;
 }
 
 /* RESPONSIVE */
@@ -116,19 +166,37 @@ section h2 {
 @media (max-width: 600px) {
 
     header {
-        padding: 45px 15px;
+        padding: 70px 20px;
     }
 
     header h1 {
-        font-size: 1.8rem;
-    }
-
-    header p {
-        font-size: 0.95rem;
+        letter-spacing: -2px;
     }
 
     main {
-        padding: 25px 15px;
+        padding: 20px 20px 70px;
+    }
+
+    .proyecto {
+        gap: 15px;
+        padding: 20px;
+        align-items: flex-start;
+    }
+
+    .numero {
+        font-size: 35px;
+    }
+
+    .contenido h3 {
+        font-size: 20px;
+    }
+
+    .flecha {
+        display: none;
+    }
+
+    .titulo-seccion h2 {
+        font-size: 19px;
     }
 
 }
