@@ -1,5 +1,4 @@
 /* CONFIGURACIÓN GENERAL */
-
 * {
     margin: 0;
     padding: 0;
@@ -16,7 +15,6 @@ body {
 }
 
 /* DECORACIÓN DE PLANTAS */
-
 .botanica {
     position: fixed;
     top: 8%;
@@ -43,7 +41,6 @@ body {
 }
 
 /* CABECERA */
-
 header {
     max-width: 900px;
     margin: auto;
@@ -78,7 +75,6 @@ header h1 span {
 }
 
 /* CONTENIDO PRINCIPAL */
-
 main {
     max-width: 900px;
     margin: auto;
@@ -106,13 +102,13 @@ main {
     color: #7892ad;
 }
 
-/* TARJETA DEL PROYECTO */
-
+/* TARJETAS DE LOS PROYECTOS */
 .proyecto {
     display: flex;
     align-items: center;
     gap: 35px;
     padding: 35px;
+    margin-bottom: 20px;
     background-color: #dce7f1;
     border: 1px solid #c7d7e8;
     transition: background-color 0.3s;
@@ -153,7 +149,6 @@ main {
 }
 
 /* ENLACES */
-
 .contenido a {
     display: inline-block;
     text-decoration: none;
@@ -179,18 +174,14 @@ main {
 }
 
 /* RESPONSIVE */
-
 @media (max-width: 1100px) {
-
     .botanica {
         opacity: 0.25;
         width: 130px;
     }
-
 }
 
 @media (max-width: 700px) {
-
     .botanica {
         display: none;
     }
@@ -228,5 +219,4 @@ main {
     .titulo-seccion h2 {
         font-size: 19px;
     }
-
 }
